@@ -108,8 +108,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const themeIcon = document.getElementById('theme-icon');
     const body = document.body;
     const saved = localStorage.getItem('theme');
-    if (saved === 'light') { body.classList.remove('dark-theme'); themeIcon.className = 'bx bx-moon'; }
-    else { body.classList.add('dark-theme'); themeIcon.className = 'bx bx-sun'; }
+    if (saved === 'dark') { body.classList.add('dark-theme'); themeIcon.className = 'bx bx-sun'; }
+    else { body.classList.remove('dark-theme'); themeIcon.className = 'bx bx-moon'; }
 
     themeBtn.addEventListener('click', () => {
         body.classList.toggle('dark-theme');
